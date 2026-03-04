@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>POPCAT CLASSIC</title>
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+            }
+            .header-container {
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                background-color: #bdaa90;
+            }
+            .title{
+                width: 80%;
+                max-width: 600px;
+                margin: 2em auto 0;
+            }
+            .cat-img {
+                width: 100%;
+                max-width: 800px;
+                margin: 0 auto;
+                flex: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                color: #ffffff;
+                font-size: 80px;
+                -webkit-text-stroke: 3px #000000;
+                font-family: sans-serif;
+                -webkit-user-select: none;
+                -moz-user-select: none;
+                user-select: none;
+            }
+            #p {
+                background-image: url("imgs/p.png");
+                background-position: bottom;
+                background-size: contain;
+                background-repeat: no-repeat;
+            }
+            #op {
+                background-image: url("imgs/op.png");
+                background-position: bottom;
+                background-size: contain;
+                background-repeat: no-repeat;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header-container">
+            <img  class="title" src="imgs/popcat.svg" alt="POPCAT">
+            <div class="cat-img" id="p">0</div>
+            <div class="cat-img" id="op"></div>
+        </div>
+    </body>
+</html>
